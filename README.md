@@ -16,6 +16,25 @@ Dashboard analítico em Python para transformar dados fictícios de vendas do va
   <img alt="Scikit-learn" src="https://img.shields.io/badge/Scikit--learn-Previs%C3%A3o-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
 </p>
 
+## Screenshots
+
+**Visão Geral** — KPIs executivos, faturamento mensal e participação dos canais
+![Visão Geral](magalu-sales-dashboard/assets/01_visao_geral.png)
+
+**Produtos e Categorias** — Top 10 por receita, lucro e quantidade; margem por categoria
+![Produtos e Categorias](magalu-sales-dashboard/assets/02_produtos_categorias.png)
+
+**Clientes e Regiões** — Ranking de estados e cidades por faturamento
+![Clientes e Regiões](magalu-sales-dashboard/assets/03_clientes_regioes.png)
+
+**Operação e Pedidos** — Status dos pedidos e formas de pagamento
+![Operação e Pedidos](magalu-sales-dashboard/assets/04_operacao_pedidos.png)
+
+**Previsão de Vendas (IA)** — Histórico e projeção com regressão linear
+![Previsão de Vendas](magalu-sales-dashboard/assets/05_previsao_vendas.png)
+
+---
+
 ## Visão Geral
 
 O **Magalu Sales Intelligence Dashboard** simula uma solução profissional de Business Intelligence construída exclusivamente com Python. O projeto foi inspirado em desafios reais de uma grande varejista brasileira, com foco em transformar uma base de vendas em respostas claras para diretoria, operação, produto e estratégia comercial.
